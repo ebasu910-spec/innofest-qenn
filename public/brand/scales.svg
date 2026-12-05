@@ -1,0 +1,12 @@
+<svg viewBox="0 0 400 400" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Весы правосудия">
+  <ellipse cx="200" cy="352" rx="92" ry="7" fill="#14213D" opacity="0.08"/>
+  <path d="M200 98 V330" stroke="#14213D" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+  <path d="M135 340 H265" stroke="#14213D" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+  <circle cx="200" cy="76" r="6" fill="#B8860B"/>
+  <path d="M80 90 H320" stroke="#14213D" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+  <circle cx="200" cy="90" r="9" fill="#B8860B"/>
+  <path d="M80 90 L40 230 M80 90 L120 230" stroke="#14213D" stroke-width="3" stroke-linecap="round" fill="none"/>
+  <path d="M30 230 L130 230 A50 28 0 0 1 30 230 Z" fill="#B8860B" stroke="#B8860B" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M320 90 L280 230 M320 90 L360 230" stroke="#14213D" stroke-width="3" stroke-linecap="round" fill="none"/>
+  <path d="M270 230 L370 230 A50 28 0 0 1 270 230 Z" fill="#B8860B" stroke="#B8860B" stroke-width="3" stroke-linejoin="round"/>
+</svg>

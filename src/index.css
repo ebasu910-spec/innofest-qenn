@@ -1,0 +1,235 @@
+@import "tailwindcss";
+@import "leaflet/dist/leaflet.css";
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  --font-sans: "Inter", "Noto Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --font-serif: "PT Serif", Georgia, serif;
+  --color-bg-paper: #F7F8FA;
+  --color-bg-dark: #0F1623;
+  --color-card-dark: #161F30;
+  --color-ink: #14213D;
+  --color-law-blue: #1D4ED8;
+  --color-star-gold: #F5B301;
+  --color-border-gold: #B8860B;
+  --color-star-empty: #9CA3AF;
+}
+
+@layer base {
+  html {
+    background-color: #F7F8FA;
+    color: #14213D;
+    font-family: var(--font-sans);
+    font-feature-settings: "locl" 1;
+    font-size: calc(16px * var(--a11y-scale, 1));
+    scroll-behavior: smooth;
+    overflow-y: auto;
+    overflow-x: clip;
+    scrollbar-width: thin;
+    scrollbar-color: #CBD5E1 #F1F5F9;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  @media (min-width: 768px) {
+    html {
+      font-size: calc(16px * var(--a11y-scale, 1));
+    }
+  }
+
+  html.dark {
+    background-color: #0F1623;
+    color: #F3F4F6;
+    scrollbar-color: #475569 #161F30;
+  }
+
+  body {
+    margin: 0;
+    min-height: 100vh;
+    overflow-y: visible;
+    overflow-x: clip;
+    background-color: inherit;
+    color: inherit;
+    font-family: var(--font-sans);
+    line-height: 1.6;
+  }
+
+  h1, h2, h3, h4 {
+    font-family: var(--font-sans);
+    font-weight: 700;
+    letter-spacing: -0.01em;
+    line-height: 1.18;
+  }
+
+  h3, h4 {
+    font-weight: 600;
+  }
+
+  html[lang="kk"] h1,
+  html[lang="kk"] h2,
+  html[lang="kk"] h3,
+  html[lang="kk"] h4 {
+    letter-spacing: -0.005em;
+  }
+
+  /* Avoid wide uppercase shouting on Kazakh words — keep natural casing and gentle tracking */
+  html[lang="kk"] .uppercase {
+    text-transform: none !important;
+    letter-spacing: 0.02em !important;
+  }
+
+  html.high-contrast {
+    filter: contrast(1.14);
+  }
+}
+
+.font-quote {
+  font-family: var(--font-serif);
+  font-style: italic;
+}
+
+.surface-card {
+  background-color: #FFFFFF;
+  border: 1px solid rgba(20, 33, 61, 0.1);
+  border-radius: 18px;
+  box-shadow: 0 8px 30px rgba(20, 33, 61, 0.06);
+}
+
+html.dark .surface-card {
+  background-color: #161F30;
+  border-color: rgba(255, 255, 255, 0.1);
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.25);
+}
+
+/* Custom thin modern scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #F1F5F9;
+}
+
+html.dark ::-webkit-scrollbar-track {
+  background: #161F30;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #CBD5E1;
+  border-radius: 9999px;
+}
+
+html.dark ::-webkit-scrollbar-thumb {
+  background: #334155;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #94A3B8;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Leaflet map container stacking isolation so header & modals stay above map controls */
+.leaflet-container {
+  z-index: 10;
+  font-family: var(--font-sans);
+}
+
+@keyframes quiet-pulse {
+  0%, 100% {
+    opacity: 0.55;
+  }
+  50% {
+    opacity: 0.9;
+  }
+}
+
+.skeleton-shimmer {
+  animation: quiet-pulse 1.8s cubic-bezier(0.22, 1, 0.36, 1) infinite;
+}
+
+/* V4: Restrained 28s slow gradient drift behind Hero */
+@keyframes hero-gradient-drift {
+  0%, 100% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+}
+
+.hero-gradient-drift {
+  background-size: 160% 160%;
+  animation: hero-gradient-drift 28s ease-in-out infinite;
+}
+
+/* V4: Subtle 20s scale(1 -> 1.04) backdrop drift */
+@keyframes hero-bg-drift {
+  0% {
+    transform: scale(1);
+  }
+  100% {
+    transform: scale(1.04);
+  }
+}
+
+.hero-bg-drift {
+  animation: hero-bg-drift 20s ease-in-out infinite alternate;
+  will-change: transform;
+}
+
+/* V4: Subtle 0.6s one-shot shine sweep on hover for primary gold CTA */
+.btn-gold-shine {
+  position: relative;
+  overflow: hidden;
+}
+
+.btn-gold-shine::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  width: 45%;
+  background: linear-gradient(105deg, transparent 0%, rgba(255, 255, 255, 0.28) 50%, transparent 100%);
+  transform: translateX(-160%);
+  pointer-events: none;
+}
+
+.btn-gold-shine:hover::after {
+  transform: translateX(280%);
+  transition: transform 0.6s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.prose-legal {
+  font-size: 1rem;
+  line-height: 1.6;
+  max-width: 65ch;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  .hero-gradient-drift,
+  .hero-bg-drift,
+  .btn-gold-shine::after {
+    animation: none !important;
+    transform: none !important;
+  }
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+@media print {
+  header, footer, nav, .no-print {
+    display: none !important;
+  }
+  body {
+    background: #ffffff !important;
+    color: #000000 !important;
+  }
+}

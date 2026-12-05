@@ -1,0 +1,8 @@
+{
+  "name": "Remix Remix Закон и Порядок РК",
+  "description": "Правовой портал и ИИ-помощник Республики Казахстан: обучение правам по Конституции РК, составление заявлений и каталог верифицированных юристов.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

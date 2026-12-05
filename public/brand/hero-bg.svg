@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 620" fill="none">
+  <g stroke="#14213D" stroke-opacity="0.35" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round">
+    <!-- Classical architectural colonnade & pediment on right -->
+    <polygon points="880,152 1140,62 1400,152" stroke-opacity="0.28"/>
+    <polygon points="914,146 1140,74 1366,146" stroke-opacity="0.18"/>
+    <rect x="892" y="152" width="496" height="16" stroke-opacity="0.3"/>
+    <rect x="900" y="168" width="480" height="10" stroke-opacity="0.22"/>
+    <!-- 5 fluted columns -->
+    <g>
+      <rect x="932" y="178" width="38" height="296" stroke-opacity="0.24"/>
+      <line x1="941" y1="184" x2="941" y2="468" stroke-opacity="0.16"/>
+      <line x1="951" y1="184" x2="951" y2="468" stroke-opacity="0.16"/>
+      <line x1="961" y1="184" x2="961" y2="468" stroke-opacity="0.16"/>
+      <rect x="926" y="474" width="50" height="12" stroke-opacity="0.24"/>
+
+      <rect x="1026" y="178" width="38" height="296" stroke-opacity="0.24"/>
+      <line x1="1035" y1="184" x2="1035" y2="468" stroke-opacity="0.16"/>
+      <line x1="1045" y1="184" x2="1045" y2="468" stroke-opacity="0.16"/>
+      <line x1="1055" y1="184" x2="1055" y2="468" stroke-opacity="0.16"/>
+      <rect x="1020" y="474" width="50" height="12" stroke-opacity="0.24"/>
+
+      <rect x="1121" y="178" width="38" height="296" stroke-opacity="0.24"/>
+      <line x1="1130" y1="184" x2="1130" y2="468" stroke-opacity="0.16"/>
+      <line x1="1140" y1="184" x2="1140" y2="468" stroke-opacity="0.16"/>
+      <line x1="1150" y1="184" x2="1150" y2="468" stroke-opacity="0.16"/>
+      <rect x="1115" y="474" width="50" height="12" stroke-opacity="0.24"/>
+
+      <rect x="1216" y="178" width="38" height="296" stroke-opacity="0.24"/>
+      <line x1="1225" y1="184" x2="1225" y2="468" stroke-opacity="0.16"/>
+      <line x1="1235" y1="184" x2="1235" y2="468" stroke-opacity="0.16"/>
+      <line x1="1245" y1="184" x2="1245" y2="468" stroke-opacity="0.16"/>
+      <rect x="1210" y="474" width="50" height="12" stroke-opacity="0.24"/>
+
+      <rect x="1310" y="178" width="38" height="296" stroke-opacity="0.24"/>
+      <line x1="1319" y1="184" x2="1319" y2="468" stroke-opacity="0.16"/>
+      <line x1="1329" y1="184" x2="1329" y2="468" stroke-opacity="0.16"/>
+      <line x1="1339" y1="184" x2="1339" y2="468" stroke-opacity="0.16"/>
+      <rect x="1304" y="474" width="50" height="12" stroke-opacity="0.24"/>
+    </g>
+    <!-- Steps plinth -->
+    <rect x="896" y="486" width="488" height="14" stroke-opacity="0.24"/>
+    <rect x="880" y="500" width="520" height="16" stroke-opacity="0.24"/>
+  </g>
+</svg>
